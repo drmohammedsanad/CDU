@@ -1,6 +1,6 @@
 # Group-clustered deletion and exact ALS unlearning
 
-Code for the paper "Group-clustered deletion requests and exact ALS unlearning" (under review).
+Code for the paper "Collateral effects of clustered deletion requests in exact matrix-factorization unlearning" (under review).
 
 The scripts delete groups of users' interactions (random, by gender, by activity), retrain ALS and iALS exactly, and measure how recommendations and explanations of the remaining users change, compared with seed noise and with warm-start unlearning.
 
